@@ -17,6 +17,8 @@ Two tasks from the Medical Segmentation Decathlon are used: **Task07 Pancreas** 
 | `results/Tables/additional/` | Additional reliability analyses: fitted temperatures, temperature-scaled entropy, decomposition of ensemble and MC-dropout entropy into expected entropy and mutual information, per-case voxel metrics, summaries and tests, and case-level reliability (mean uncertainty per case against case Dice). `results/additional_results.json` bundles them. |
 | `results/Figures/` | Figures of the study (framework and estimator overviews, Stage-1 equivalence, Stage-2 estimators, reliability and risk–coverage curves, coherence diagnostic, qualitative panels). |
 | `analysis/` | Scripts that turn the tables into statistics, LaTeX tables and figures. |
+| `nnunet/` | Full-resolution nnU-Net v2 reference on the pancreas task (Slurm scripts): training on all training volumes and five-fold cross-validation, test predictions with and without mirroring TTA, accuracy evaluation and the uncertainty analysis. See `nnunet/README.md`. |
+| `results/Tables/nnunet/` | nnU-Net results: accuracy against the baseline (`accuracy_summary.json`), fitted temperatures, Dice equivalence between cross-validation models, estimator comparisons and `summary.json`. |
 
 ## Training protocol
 
