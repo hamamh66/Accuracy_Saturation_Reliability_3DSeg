@@ -1,6 +1,5 @@
 #!/bin/bash
 #SBATCH --job-name=nnunet_pancreas
-#SBATCH --account=<allocation>
 #SBATCH --gpus-per-node=h100:1
 #SBATCH --cpus-per-task=16
 #SBATCH --mem=64G

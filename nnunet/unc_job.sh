@@ -1,5 +1,4 @@
 #!/bin/bash
-#SBATCH --account=<allocation>
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=48G
 #SBATCH --time=0-08:00:00

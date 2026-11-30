@@ -1,6 +1,6 @@
 # nnU-Net reference (pancreas)
 
-Scripts for the full-resolution nnU-Net reference of paper, written for a Slurm cluster with one NVIDIA H100 per training job. All paths are relative to `~/scratch/nnunet`; replace `<allocation>` with your Slurm account.
+Scripts for the full-resolution nnU-Net reference of paper, written for a Slurm cluster with one NVIDIA H100 per training job. All paths are relative to `~/scratch/nnunet`.
 
 | File | Purpose |
 |---|---|
